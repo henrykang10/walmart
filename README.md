@@ -156,8 +156,8 @@ MS Business Analytics Capstone · Sponsored by Walmart U.S. Workforce Management
 
 | Member | Role |
 |---|---|
-| Henry Kangten | Data modeling, feature engineering, XGBoost pipeline, Holt-Winters |
-| Gurleenkaur Bhatia | Business framing, data preparation |
+| Gurleenkaur Bhatia | Data modeling, XGBoost pipeline, Holt-Winters |
+| Henry Kangten | Business framing, data preparation, feature engineering |
 | Camilo Bascolo | Model evaluation, accuracy scorecard |
 | Kaushik Muthamilselvan | External signal integration, Google Trends pipeline |
 | Yuhyeon Seo | SARIMA, Prophet implementation, visualization |
